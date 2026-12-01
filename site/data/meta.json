@@ -1,63 +1,63 @@
 {
- "built_at": "2026-11-30T21:32:11+08:00",
+ "built_at": "2026-12-01T21:31:10+08:00",
  "counts": {
   "themes": 317,
-  "themes_claude": 43,
+  "themes_claude": 45,
   "wiki": 2022,
-  "wiki_claude": 309,
-  "reports": 14,
-  "gap": 331
+  "wiki_claude": 313,
+  "reports": 15,
+  "gap": 324
  },
  "latest": {
-  "theme": "2026-11-30",
-  "report": "2026-11-30",
-  "chips": "20261127",
-  "macro": "2026-11-25"
+  "theme": "2026-12-01",
+  "report": "2026-12-01",
+  "chips": "20261201",
+  "macro": "2026-11-30"
  },
  "last_run": {
-  "started_at": "2026-11-30T21:00:00+08:00",
+  "started_at": "2026-12-01T21:00:00+08:00",
   "steps": [
    {
     "name": "registry",
     "ok": true,
-    "note": "1997 檔",
-    "sec": 4
+    "note": "1998 檔",
+    "sec": 13
    },
    {
     "name": "macro",
     "ok": true,
-    "note": "總金線 2026-11-25",
+    "note": "總金線 2026-11-30",
     "sec": 0
    },
    {
     "name": "chips",
     "ok": true,
-    "note": "法人資料最新 20261127",
-    "sec": 33
+    "note": "法人資料最新 20261201",
+    "sec": 2
    },
    {
     "name": "themes",
     "ok": true,
     "note": "完成 7 個題材",
-    "sec": 1379
+    "sec": 1414
    },
    {
     "name": "verify",
     "ok": true,
-    "note": "核對 567 檔概念股：出處確認 349、核心降為延伸 44、代號不符移除 0",
-    "sec": 15
+    "note": "核對 597 檔概念股：出處確認 360、核心降為延伸 32、代號不符移除 0",
+    "sec": 27
    },
    {
     "name": "wiki",
     "ok": true,
-    "note": "重寫 7/7 檔個股簡介",
-    "sec": 193
+    "note": "重寫 4/4 檔個股簡介",
+    "sec": 114
    },
    {
     "name": "gaps",
     "ok": true,
-    "note": "新增 0 則預期落差",
-    "sec": 18
+    "note": "新增 1 則預期落差",
+    "sec": 23
    },
    {
     "name": "gapcheck",
@@ -68,8 +68,8 @@
    {
     "name": "report",
     "ok": true,
-    "note": "日報 2026-11-30 完成",
-    "sec": 287
+    "note": "日報 2026-12-01 完成",
+    "sec": 275
    },
    {
     "name": "flows",
@@ -78,6 +78,6 @@
     "sec": 0
    }
   ],
-  "finished_at": "2026-11-30T21:32:10+08:00"
+  "finished_at": "2026-12-01T21:31:09+08:00"
  }
 }
