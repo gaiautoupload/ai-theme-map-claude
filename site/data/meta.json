@@ -1,27 +1,27 @@
 {
- "built_at": "2026-12-03T21:00:23+08:00",
+ "built_at": "2026-12-04T21:01:38+08:00",
  "counts": {
   "themes": 317,
   "themes_claude": 45,
   "wiki": 2022,
   "wiki_claude": 313,
   "reports": 15,
-  "gap": 293
+  "gap": 282
  },
  "latest": {
   "theme": "2026-12-01",
   "report": "2026-12-01",
-  "chips": "20261203",
+  "chips": "20261204",
   "macro": "2026-12-02"
  },
  "last_run": {
-  "started_at": "2026-12-03T21:00:00+08:00",
+  "started_at": "2026-12-04T21:00:00+08:00",
   "steps": [
    {
     "name": "registry",
     "ok": true,
     "note": "1998 檔",
-    "sec": 5
+    "sec": 41
    },
    {
     "name": "macro",
@@ -32,8 +32,8 @@
    {
     "name": "chips",
     "ok": true,
-    "note": "法人資料最新 20261203",
-    "sec": 3
+    "note": "法人資料最新 20261204",
+    "sec": 42
    },
    {
     "name": "themes",
@@ -57,7 +57,7 @@
     "name": "gaps",
     "ok": false,
     "note": "ClaudeError: 預期落差篩選：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
-    "sec": 5
+    "sec": 6
    },
    {
     "name": "gapcheck",
@@ -68,7 +68,7 @@
    {
     "name": "report",
     "ok": false,
-    "note": "ClaudeError: 日報 2026-12-03：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
+    "note": "ClaudeError: 日報 2026-12-04：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
     "sec": 4
    },
    {
@@ -78,6 +78,6 @@
     "sec": 0
    }
   ],
-  "finished_at": "2026-12-03T21:00:22+08:00"
+  "finished_at": "2026-12-04T21:01:37+08:00"
  }
 }
