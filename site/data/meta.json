@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10T00:34:45+08:00",
+ "built_at": "2026-12-10T21:00:31+08:00",
  "counts": {
   "themes": 317,
   "themes_claude": 45,
@@ -11,29 +11,29 @@
  "latest": {
   "theme": "2026-12-01",
   "report": "2026-12-01",
-  "chips": "20261209",
-  "macro": "2026-12-02"
+  "chips": "20261210",
+  "macro": "2026-12-08"
  },
  "last_run": {
-  "started_at": "2026-12-10T00:34:31+08:00",
+  "started_at": "2026-12-10T21:00:00+08:00",
   "steps": [
    {
     "name": "registry",
     "ok": true,
     "note": "1998 檔",
-    "sec": 1
+    "sec": 16
    },
    {
     "name": "macro",
     "ok": true,
-    "note": "總金線 2026-12-02",
+    "note": "總金線 2026-12-08",
     "sec": 0
    },
    {
     "name": "chips",
     "ok": true,
-    "note": "法人資料最新 20261209",
-    "sec": 0
+    "note": "法人資料最新 20261210",
+    "sec": 1
    },
    {
     "name": "themes",
@@ -45,7 +45,7 @@
     "name": "verify",
     "ok": true,
     "note": "核對 597 檔概念股：出處確認 360、核心降為延伸 0、代號不符移除 0",
-    "sec": 0
+    "sec": 1
    },
    {
     "name": "wiki",
@@ -68,7 +68,7 @@
    {
     "name": "report",
     "ok": false,
-    "note": "ClaudeError: 日報 2026-12-09：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
+    "note": "ClaudeError: 日報 2026-12-10：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
     "sec": 4
    },
    {
@@ -78,6 +78,6 @@
     "sec": 0
    }
   ],
-  "finished_at": "2026-12-10T00:34:44+08:00"
+  "finished_at": "2026-12-10T21:00:30+08:00"
  }
 }
