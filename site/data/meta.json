@@ -1,63 +1,45 @@
 {
- "built_at": "2026-12-24T21:01:11+08:00",
+ "built_at": "2026-12-25T15:47:51+08:00",
  "counts": {
   "themes": 317,
-  "themes_claude": 45,
+  "themes_claude": 47,
   "wiki": 2022,
   "wiki_claude": 313,
-  "reports": 15,
-  "gap": 116
+  "reports": 16,
+  "gap": 114
  },
  "latest": {
-  "theme": "2026-12-01",
-  "report": "2026-12-01",
+  "theme": "2026-12-25",
+  "report": "2026-12-24",
   "chips": "20261224",
   "macro": "2026-12-23"
  },
  "last_run": {
-  "started_at": "2026-12-24T21:00:02+08:00",
+  "started_at": "2026-12-25T15:04:45+08:00",
   "steps": [
    {
-    "name": "registry",
-    "ok": true,
-    "note": "2004 檔",
-    "sec": 3
-   },
-   {
-    "name": "macro",
-    "ok": true,
-    "note": "總金線 2026-12-23",
-    "sec": 0
-   },
-   {
-    "name": "chips",
-    "ok": true,
-    "note": "法人資料最新 20261224",
-    "sec": 3
-   },
-   {
     "name": "themes",
-    "ok": false,
-    "note": "ClaudeError: 題材發掘：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
-    "sec": 4
+    "ok": true,
+    "note": "完成 7 個題材",
+    "sec": 1393
    },
    {
     "name": "verify",
     "ok": true,
-    "note": "核對 594 檔概念股：出處確認 357、核心降為延伸 0、代號不符移除 0",
-    "sec": 1
+    "note": "核對 628 檔概念股：出處確認 401、核心降為延伸 16、代號不符移除 0",
+    "sec": 17
    },
    {
     "name": "wiki",
-    "ok": false,
-    "note": "ClaudeError: 個股簡介全部失敗：['個股：2330 台積電：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expir', '個股：2308 台達電：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expir']",
-    "sec": 33
+    "ok": true,
+    "note": "重寫 30/30 檔個股簡介",
+    "sec": 686
    },
    {
     "name": "gaps",
-    "ok": false,
-    "note": "ClaudeError: 預期落差篩選：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
-    "sec": 8
+    "ok": true,
+    "note": "新增 3 則預期落差",
+    "sec": 31
    },
    {
     "name": "gapcheck",
@@ -67,17 +49,17 @@
    },
    {
     "name": "report",
-    "ok": false,
-    "note": "ClaudeError: 日報 2026-12-24：Claude Code 回報錯誤：success Failed to authenticate: OAuth session expired and could not be refreshed",
-    "sec": 10
+    "ok": true,
+    "note": "日報 2026-12-24 完成",
+    "sec": 456
    },
    {
     "name": "flows",
     "ok": true,
     "note": "題材火勢已重算",
-    "sec": 1
+    "sec": 0
    }
   ],
-  "finished_at": "2026-12-24T21:01:07+08:00"
+  "finished_at": "2026-12-25T15:47:50+08:00"
  }
 }
