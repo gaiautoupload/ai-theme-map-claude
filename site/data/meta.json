@@ -1,8 +1,8 @@
 {
- "built_at": "2026-12-25T15:47:51+08:00",
+ "built_at": "2026-12-25T21:44:57+08:00",
  "counts": {
   "themes": 317,
-  "themes_claude": 47,
+  "themes_claude": 49,
   "wiki": 2022,
   "wiki_claude": 313,
   "reports": 16,
@@ -15,31 +15,49 @@
   "macro": "2026-12-23"
  },
  "last_run": {
-  "started_at": "2026-12-25T15:04:45+08:00",
+  "started_at": "2026-12-25T21:00:01+08:00",
   "steps": [
+   {
+    "name": "registry",
+    "ok": true,
+    "note": "2005 檔",
+    "sec": 3
+   },
+   {
+    "name": "macro",
+    "ok": true,
+    "note": "總金線 2026-12-23",
+    "sec": 0
+   },
+   {
+    "name": "chips",
+    "ok": true,
+    "note": "法人資料最新 20261224",
+    "sec": 0
+   },
    {
     "name": "themes",
     "ok": true,
     "note": "完成 7 個題材",
-    "sec": 1393
+    "sec": 1420
    },
    {
     "name": "verify",
     "ok": true,
-    "note": "核對 628 檔概念股：出處確認 401、核心降為延伸 16、代號不符移除 0",
-    "sec": 17
+    "note": "核對 653 檔概念股：出處確認 432、核心降為延伸 9、代號不符移除 0",
+    "sec": 25
    },
    {
     "name": "wiki",
     "ok": true,
     "note": "重寫 30/30 檔個股簡介",
-    "sec": 686
+    "sec": 685
    },
    {
     "name": "gaps",
     "ok": true,
-    "note": "新增 3 則預期落差",
-    "sec": 31
+    "note": "沒有新的候選新聞",
+    "sec": 2
    },
    {
     "name": "gapcheck",
@@ -51,7 +69,7 @@
     "name": "report",
     "ok": true,
     "note": "日報 2026-12-24 完成",
-    "sec": 456
+    "sec": 559
    },
    {
     "name": "flows",
@@ -60,6 +78,6 @@
     "sec": 0
    }
   ],
-  "finished_at": "2026-12-25T15:47:50+08:00"
+  "finished_at": "2026-12-25T21:44:56+08:00"
  }
 }
