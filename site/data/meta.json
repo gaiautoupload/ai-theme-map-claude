@@ -1,27 +1,75 @@
 {
- "built_at": "2026-12-28T23:08:38+08:00",
+ "built_at": "2026-12-29T21:37:26+08:00",
  "counts": {
   "themes": 320,
-  "themes_claude": 54,
+  "themes_claude": 56,
   "wiki": 2022,
-  "wiki_claude": 313,
-  "reports": 17,
-  "gap": 104
+  "wiki_claude": 314,
+  "reports": 18,
+  "gap": 92
  },
  "latest": {
-  "theme": "2026-12-28",
-  "report": "2026-12-28",
-  "chips": "20261228",
-  "macro": "2026-12-23"
+  "theme": "2026-12-29",
+  "report": "2026-12-29",
+  "chips": "20261229",
+  "macro": "2026-12-24"
  },
  "last_run": {
-  "started_at": "2026-12-28T23:00:01+08:00",
+  "started_at": "2026-12-29T21:00:01+08:00",
   "steps": [
+   {
+    "name": "registry",
+    "ok": true,
+    "note": "2008 檔",
+    "sec": 3
+   },
+   {
+    "name": "macro",
+    "ok": true,
+    "note": "總金線 2026-12-24",
+    "sec": 0
+   },
+   {
+    "name": "chips",
+    "ok": true,
+    "note": "法人資料最新 20261229",
+    "sec": 6
+   },
+   {
+    "name": "themes",
+    "ok": true,
+    "note": "完成 7 個題材",
+    "sec": 1278
+   },
+   {
+    "name": "verify",
+    "ok": true,
+    "note": "核對 753 檔概念股：出處確認 513、核心降為延伸 4、代號不符移除 0",
+    "sec": 19
+   },
+   {
+    "name": "wiki",
+    "ok": true,
+    "note": "重寫 30/30 檔個股簡介",
+    "sec": 713
+   },
+   {
+    "name": "gaps",
+    "ok": true,
+    "note": "今天沒有符合的預期落差新聞",
+    "sec": 7
+   },
+   {
+    "name": "gapcheck",
+    "ok": true,
+    "note": "預期落差連動股：保留 0、移除 0（新聞內文沒提到或代號不符）",
+    "sec": 0
+   },
    {
     "name": "report",
     "ok": true,
-    "note": "日報 2026-12-28 完成",
-    "sec": 515
+    "note": "日報 2026-12-29 完成",
+    "sec": 218
    },
    {
     "name": "flows",
@@ -30,6 +78,6 @@
     "sec": 0
    }
   ],
-  "finished_at": "2026-12-28T23:08:36+08:00"
+  "finished_at": "2026-12-29T21:37:25+08:00"
  }
 }
